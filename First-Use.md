@@ -7,7 +7,7 @@ This page explores how to configure the application before using it for the firs
 ### Starting the application for the first time
 
 The application can be found by:
-* searching for Exam Document Manager in the Windows taskbar
+* using [Windows Search](https://support.microsoft.com/en-us/windows/search-for-anything-anywhere-b14cc5bf-c92a-1e73-ea18-2845891e6cc8)
 * using the Start Menu, Taskbar or Desktop shortcuts created in the [installation wizard](https://github.com/JamieSullivan12/file-manager/wiki/Installation#install-exam-document-manager)
 * navigating to the application executable in the default directory (`C:/Program Files (x86)/Exam Document Manager`) or the custom selected directory given during the [installation wizard](https://github.com/JamieSullivan12/file-manager/wiki/Installation#install-exam-document-manager)
 
