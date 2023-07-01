@@ -1,5 +1,3 @@
-# Splash screen (main document viewer)
-
 ![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/aabbc49c-e4e8-4fc3-93cc-085b694eacc3)
 
 ### Examination document heirarchy
