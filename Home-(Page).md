@@ -1,6 +1,6 @@
 ![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/aabbc49c-e4e8-4fc3-93cc-085b694eacc3)
 
-## Examination document heirarchy
+# Examination document heirarchy
 
 The splash screen lets the user view all examination documents they have added/imported in a hierarchical [treeview](https://en.wikipedia.org/wiki/Tree_view) shown below. 
 
@@ -12,19 +12,19 @@ The hierarchy includes:
 * the **grade** achieved (by the user). Blank if no marks or grade boundaries* given
 * the **notes** inputted (by the user)
 
-## Row selection
+# Row selection
 
 Rows in the heirarchy can be selected by left clicking on them. The following events are possible:
 * **single click**: will give the row a blue highlight to indicate it is selected. More than one row may be selected using SHIFT or CTRL alongise the left click
 * **double click**: will open the selected examination document row in the document viewer tab
 
-## Sorting
+# Sorting
 
 Each column in the examination document heirarchy can be sorted by clicking (ONCE) on a column header. The column header can then be clicked again to reverse the sort.
 
 **NOTE:** only one column can be sorted at a time. Blank fields in the columns are ignored during sort. All columns (excluding the date column) are sorted alphabetically, including numbers.
 
-## Filtering
+# Filtering
 
 ![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/431c0130-3672-4f80-980b-1b2a004ac448)
 
@@ -33,7 +33,7 @@ The data in the examination document hierarchy can be filtered using the text bo
 **NOTE:** Filters are not case sensitive. A blank entry into a filter box means no filter is applied. Multiple filters can be applied at once.'
 
 
-## Average values
+# Average values
 
 ![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/96472112-464c-49f7-9fab-419b9729be56)
 
@@ -42,7 +42,7 @@ Any past papers where mark and/or grade boundary* data is inserted is included i
 **NOTE:** All marks and grade boundaries are shown in percentage form. These percentages are automatically calculated from the given mark and/or grade boundaries* in the examination document viewer.
 
 
-## Other options
+# Other options
 
 ![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/ac9e0663-8cdb-4597-b2db-4cf0c6ef5661)
 
