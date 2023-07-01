@@ -16,7 +16,7 @@ OS file management
 
 ### [Main](https://github.com/JamieSullivan12/file-manager/wiki/Home-(Page))
 
-## [Documents](https://github.com/JamieSullivan12/file-manager/wiki/Documents-(Page))
+### [Documents](https://github.com/JamieSullivan12/file-manager/wiki/Documents-(Page))
 
 #### [Creating a new document](https://github.com/JamieSullivan12/file-manager/wiki/Documents-(Page)#creating-a-new-examination-document)
 
