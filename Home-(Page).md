@@ -12,13 +12,13 @@ The hierarchy includes:
 * the **grade** achieved (by the user). Blank if no marks or grade boundaries* given
 * the **notes** inputted (by the user)
 
-# Row selection
+## Row selection
 
 Rows in the heirarchy can be selected by left clicking on them. The following events are possible:
 * **single click**: will give the row a blue highlight to indicate it is selected. More than one row may be selected using SHIFT or CTRL alongise the left click
 * **double click**: will open the selected examination document row in the document viewer tab
 
-# Sorting
+## Sorting
 
 Each column in the examination document heirarchy can be sorted by clicking (ONCE) on a column header. The column header can then be clicked again to reverse the sort.
 
