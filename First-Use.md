@@ -21,3 +21,5 @@ To run the application, click on the executable (.exe) file.
 # First use (setup wizard)
 
 If it has not been previously configured, the program opens automatically to the [configuration page](https://github.com/JamieSullivan12/file-manager/wiki/Settings-(Page)#configuration)
+
+![image](https://github.com/JamieSullivan12/file-manager/assets/39234137/6ccfe656-89fa-4218-ae89-87352b314ce2)
