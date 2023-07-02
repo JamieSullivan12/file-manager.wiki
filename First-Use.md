@@ -20,4 +20,4 @@ To run the application, click on the executable (.exe) file.
 
 # First use (setup wizard)
 
-The program will open with an installation wizard
+If it has not been previously configured, the program opens automatically to the [configuration page](https://github.com/JamieSullivan12/file-manager/wiki/Settings-(Page)#configuration)
